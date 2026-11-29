@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:9333ea&height=200&section=header&text=Subeen%20Chang&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Frontend%20Developer%20%C2%B7%20React%20%C2%B7%20TypeScript&descSize=16&descAlignY=56" alt="Subeen Chang | Frontend Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d9f99d,100:a3e635&height=200&section=header&text=Subeen%20Chang&fontSize=44&fontColor=1a2e05&fontAlignY=36&desc=Frontend%20Developer%20%C2%B7%20React%20%C2%B7%20TypeScript&descSize=16&descAlignY=56" alt="Subeen Chang | Frontend Developer" />
 </p>
 
 <p align="center">
@@ -57,11 +57,11 @@ B2B 업무 도구와 관리자 화면을 만들어 온 6년 차 프론트엔드 
 
 ### 개인 프로젝트
 
-**놀러와 마이홈 게임 계산기**&nbsp; <a href="https://myhome-nine-topaz.vercel.app"><img src="https://img.shields.io/badge/%EC%84%9C%EB%B9%84%EC%8A%A4-4f46e5?style=flat-square" alt="서비스" /></a> <a href="https://github.com/shuobyian/my-home-frontend"><img src="https://img.shields.io/badge/Frontend-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="Frontend" /></a> <a href="https://github.com/shuobyian/my-home-backend"><img src="https://img.shields.io/badge/Backend-092E20?style=flat-square&logo=django&logoColor=white" alt="Backend" /></a>
+**놀러와 마이홈 게임 계산기**&nbsp; <a href="https://myhome-nine-topaz.vercel.app"><img src="https://img.shields.io/badge/%EC%84%9C%EB%B9%84%EC%8A%A4-4d7c0f?style=flat-square" alt="서비스" /></a> <a href="https://github.com/shuobyian/my-home-frontend"><img src="https://img.shields.io/badge/Frontend-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="Frontend" /></a> <a href="https://github.com/shuobyian/my-home-backend"><img src="https://img.shields.io/badge/Backend-092E20?style=flat-square&logo=django&logoColor=white" alt="Backend" /></a>
 
 게임 제작 물품의 재료·비용을 계산하는 웹 서비스입니다. 2020.08 ~ 2025.10 운영하며 누적 사용자 약 3.3천 명(GA, 2023.08 ~ 2025.10)이 썼고,
 2026.10 백엔드를 NestJS에서 Django로 옮기며 API·DB 호환을 지키고 골든 시나리오 50개(232건)로 결과를 비교한 뒤 2026.11 다시 공개했습니다.
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,100:9333ea&height=100&section=footer" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d9f99d,100:a3e635&height=100&section=footer" alt="" />
 </p>
